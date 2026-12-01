@@ -6,6 +6,24 @@ Bot untuk **Ostia TestNet** — chain EVM ZK milik Rome Protocol yang settle di 
 Chain ID `770101`, coin `tROME`. Repo ini dokumentasi produk; source dijual terpisah lewat
 [@OG_LYID_bot](https://t.me/OG_LYID_bot).
 
+## Proof it runs
+
+Setiap gambar di bawah adalah output nyata bot ini di mesin ini — bukan mockup. Nama wallet disamarkan; angka dan tx hash tidak diubah, dan semuanya bisa dicek di explorer Ostia.
+
+**Faucet Ostia dilindungi `pagePass`. Token Turnstile harus dipecahkan dengan `cData` yang sama, dari cookie dan proxy yang sama. Dua wallet baru, dua-duanya masuk antrean pada percobaan pertama.**
+
+![Faucet Ostia dilindungi `pagePass`. Token Turnstile harus dipecahkan dengan `cData` yang sama, dari cookie dan proxy yang sama. Dua wallet baru, dua-duanya masuk antrean pada percobaan pertama.](docs/screenshots/sniper.png)
+
+**Misi on-chain lengkap dalam satu jalan: Ostia Pass NFT, dua Ostia Items, wrap tROME jadi WtROME, approve, lalu swap ke CC lewat router Uniswap V2 resmi. Semua `status=1`.**
+
+![Misi on-chain lengkap dalam satu jalan: Ostia Pass NFT, dua Ostia Items, wrap tROME jadi WtROME, approve, lalu swap ke CC lewat router Uniswap V2 resmi. Semua `status=1`.](docs/screenshots/missions.png)
+
+**Screenshot adalah klaim, jadi setiap hash di kartu sebelumnya dibaca ulang langsung dari RPC: `status=1`, block, dan gas nyata. Delapan belas dari delapan belas transaksi lolos.**
+
+![Screenshot adalah klaim, jadi setiap hash di kartu sebelumnya dibaca ulang langsung dari RPC: `status=1`, block, dan gas nyata. Delapan belas dari delapan belas transaksi lolos.](docs/screenshots/receipt.png)
+
+---
+
 ## Kenapa proyek ini tipis informasinya
 
 Postingan yang beredar cuma "coba swap / add LP / bridge" tanpa detail apa pun. Tidak ada
