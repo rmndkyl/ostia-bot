@@ -1,6 +1,6 @@
 # Ostia Bot — Rome Protocol TestNet Farmer + Faucet Sniper
 
-**Versi:** 1.1.0 · **Harga:** Rp 80.000 (~$5) · **Kontak pembelian:** [@rmndkyl](https://t.me/rmndkyl)
+**Versi:** 1.1.0 · **Harga:** Rp 30.000 (~$2) · **Kontak pembelian:** [@rmndkyl](https://t.me/rmndkyl)
 
 Bot untuk **Ostia TestNet** — chain EVM ZK milik Rome Protocol yang settle di Canton Network.
 Chain ID `770101`, coin `tROME`. Repo ini dokumentasi produk; source dijual terpisah lewat
